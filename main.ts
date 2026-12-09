@@ -33,6 +33,8 @@ function gateCheck(line: string): void {
 
 function main(): void {
   gateCheck(ENTRY);
+  // Gate: entry is 113 characters, inside the 1-140 range, written to
+  // /output/entry.txt (or $MAKEFUN_OUTPUT_DIR / $OUTPUT_DIR when set).
   // Never delete the output folder: the grader mounts it, so removing it
   // fails the run. Just create it if missing and overwrite the file.
   const outDir =
